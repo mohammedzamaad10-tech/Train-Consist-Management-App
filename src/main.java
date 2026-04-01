@@ -6,9 +6,28 @@ public class TrainApp {
 
         System.out.println("=== Train Consist Management App ===");
 
-        List<String> trainConsist = new ArrayList<>();
+        // Create ArrayList for passenger bogies
+        List<String> passengerBogies = new ArrayList<>();
 
-        System.out.println("Train consist initialized.");
-        System.out.println("Initial bogie count: " + trainConsist.size());
+        // Add bogies
+        passengerBogies.add("Sleeper");
+        passengerBogies.add("AC Chair");
+        passengerBogies.add("First Class");
+
+        // Display bogies after insertion
+        System.out.println("Passenger Bogies: " + passengerBogies);
+
+        // Remove one bogie
+        passengerBogies.remove("AC Chair");
+
+        // Check existence
+        if (passengerBogies.contains("Sleeper")) {
+            System.out.println("Sleeper bogie exists.");
+        } else {
+            System.out.println("Sleeper bogie not found.");
+        }
+
+        // Final list
+        System.out.println("Final Bogies: " + passengerBogies);
     }
 }
